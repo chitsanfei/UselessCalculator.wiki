@@ -6,4 +6,4 @@
 
 # 配置步骤
 请详细阅读下列文档，来学习如何使用这一计算器
-[在windows/linux/macos下配置](https://github.com/MashiroSA/UselessCalculator/wiki/%E9%85%8D%E7%BD%AE)
+- [在windows/linux/macos下配置](https://github.com/MashiroSA/UselessCalculator/wiki/%E9%85%8D%E7%BD%AE)
